@@ -189,6 +189,27 @@
   .mq h3{font-size:23px;color:var(--gold-soft);margin-top:14px}
   .mq h3::before{content:"";display:block;width:30px;height:1px;background:var(--gold);margin:0 auto 8px}
   .mq p{font-size:14px;color:var(--muted)}
+  .mq-w{display:inline-block;margin-top:4px;font-size:12px;letter-spacing:.14em;color:var(--gold)}
+  /* Hũ quà: 2 ảnh cạnh nhau + bảng trọng lượng */
+  .hq{position:relative;max-width:980px;margin:64px auto 0;padding-top:48px;border-top:1px solid var(--line);text-align:center}
+  .hq .sec-lead{margin:0 auto}
+  .hq-pics{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;margin:32px 0 36px}
+  .hq-pics img{display:block;width:100%;height:auto;max-width:100%}
+  .hq-cut{filter:drop-shadow(0 14px 18px rgba(0,0,0,.55))}
+  .hq-photo{border-radius:14px;border:1px solid var(--gold);aspect-ratio:4/3;object-fit:cover}
+  .hq-tables{display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:14px;align-items:start;text-align:left}
+  .hq-table-wrap{min-width:0;overflow-x:auto;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+  .hq-table{width:100%;border-collapse:collapse;background:transparent;color:var(--ink);text-align:left;font-size:14.5px}
+  .hq-table th{background:transparent;color:var(--gold);border-bottom:1px solid var(--line);font-weight:400;font-size:12px;letter-spacing:.18em;text-transform:uppercase;padding:12px 16px}
+  .hq-table td{padding:10px 12px;border-top:1px solid var(--line)}
+  .hq-table tr.hq-g th{text-align:left;width:auto;color:var(--gold);font-size:11.5px;letter-spacing:.2em;padding:16px 16px 8px;border-bottom:1px solid var(--gold)}
+  .hq-table tr.hq-g + tr td{border-top:0}
+  .hq-table td:first-child,.hq-table th:first-child{width:56px;text-align:center}
+  .hq-table td:first-child{font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--gold);font-variant-numeric:lining-nums}
+  .hq-table td:last-child,.hq-table th:last-child{text-align:right;white-space:nowrap}
+  .hq-table td:last-child{color:var(--gold-soft);font-weight:400}
+  @media(max-width:900px){.hq-tables{grid-template-columns:1fr;gap:20px;max-width:640px;margin:0 auto}.hq-tables .hq-table-wrap+.hq-table-wrap{border-top:0}.hq-tables .hq-table-wrap+.hq-table-wrap thead{display:none}}
+  @media(max-width:700px){.hq{margin-top:48px;padding-top:36px}.hq-pics{grid-template-columns:1fr;gap:18px}.hq-table{font-size:13.5px}.hq-table td,.hq-table th{padding:9px 10px}}
   /* Vang laRuVie: chiều cao chai theo tỷ lệ thật (500 ml = H, 200 ml = H/2) */
   .wn{position:relative;max-width:980px;margin:64px auto 0;padding-top:48px;border-top:1px solid var(--line);text-align:center;--H:300px}
   .wn-title{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,5vw,48px);color:var(--gold-soft);line-height:1.1;margin:8px 0 10px}
@@ -474,17 +495,72 @@
   <div class="wrap">
     <span class="eyebrow">Hương vị bên trong</span>
     <h2 class="sec-title">Mâm quà <em>ngày Tết</em></h2>
-    <p class="sec-lead">Tuyển chọn các món ăn ngày xuân với hương vị đa dạng, từ trái cây sấy dẻo, các loại hạt dinh dưỡng đến thức ăn vặt đậm vị. Mỗi món được đóng gói riêng 100g, chỉn chu trong hộp giấy mang họa tiết Tết.</p>
+    <p class="sec-lead">Tuyển chọn các món ăn ngày xuân với hương vị đa dạng, từ trái cây sấy dẻo, các loại hạt dinh dưỡng đến thức ăn vặt đậm vị. Mỗi món được đóng túi hút chân không, đặt trong hộp giấy mang họa tiết Tết.</p>
     <div class="mq-grid">
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/xoai.webp" alt="Xoài sấy dẻo" loading="lazy"></div><h3>Xoài sấy dẻo</h3><p>Chua ngọt, thơm xoài chín</p></div>
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/dieu-bo-mat-ong.webp" alt="Hạt điều bơ mật ong" loading="lazy"></div><h3>Hạt điều bơ mật ong</h3><p>Bùi béo, ngọt dịu</p></div>
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/macca.webp" alt="Macca" loading="lazy"></div><h3>Macca</h3><p>Hạt to, béo thanh</p></div>
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/atiso.webp" alt="Hoa atiso sấy dẻo" loading="lazy"></div><h3>Hoa atiso sấy dẻo</h3><p>Ngọt thanh, dẻo mềm</p></div>
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/chala.webp" alt="Chà là sấy dẻo" loading="lazy"></div><h3>Chà là sấy dẻo</h3><p>Ngọt tự nhiên</p></div>
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/thom-chocolate.webp" alt="Thơm chocolate" loading="lazy"></div><h3>Thơm chocolate</h3><p>Trẻ nhỏ đều mê</p></div>
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/dieu-dom.webp" alt="Đậu phộng rong biển" loading="lazy"></div><h3>Đậu phộng rong biển</h3><p>Giòn rụm, đậm vị</p></div>
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/kho-ga.webp" alt="Khô gà lá chanh" loading="lazy"></div><h3>Khô gà lá chanh</h3><p>Cay nhẹ, thơm lá chanh</p></div>
-      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/tra-lai.webp" alt="Trà lài thượng hạng" loading="lazy"></div><h3>Trà lài thượng hạng</h3><p>Thơm dịu hương nhài</p></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/xoai.webp" alt="Xoài sấy dẻo" loading="lazy"></div><h3>Xoài sấy dẻo</h3><p>Chua ngọt, thơm xoài chín</p><span class="mq-w">Túi 100g</span></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/dieu-bo-mat-ong.webp" alt="Hạt điều bơ mật ong" loading="lazy"></div><h3>Hạt điều bơ mật ong</h3><p>Bùi béo, ngọt dịu</p><span class="mq-w">Túi 100g</span></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/macca.webp" alt="Macca" loading="lazy"></div><h3>Macca</h3><p>Hạt to, béo thanh</p><span class="mq-w">Túi 100g</span></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/atiso.webp" alt="Hoa atiso sấy dẻo" loading="lazy"></div><h3>Hoa atiso sấy dẻo</h3><p>Ngọt thanh, dẻo mềm</p><span class="mq-w">Túi 100g</span></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/chala.webp" alt="Chà là sấy dẻo" loading="lazy"></div><h3>Chà là sấy dẻo</h3><p>Ngọt tự nhiên</p><span class="mq-w">Túi 100g</span></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/thom-chocolate.webp" alt="Thơm chocolate" loading="lazy"></div><h3>Thơm chocolate</h3><p>Trẻ nhỏ đều mê</p><span class="mq-w">Túi 100g</span></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/dieu-dom.webp" alt="Đậu phộng rong biển" loading="lazy"></div><h3>Đậu phộng rong biển</h3><p>Giòn rụm, đậm vị</p><span class="mq-w">Túi 100g</span></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/kho-ga.webp" alt="Khô gà lá chanh" loading="lazy"></div><h3>Khô gà lá chanh</h3><p>Cay nhẹ, thơm lá chanh</p><span class="mq-w">Túi 100g</span></div>
+      <div class="mq"><div class="mq-bowl"><img src="img/tet/food/tra-lai.webp" alt="Trà lài thượng hạng" loading="lazy"></div><h3>Trà lài thượng hạng</h3><p>Thơm dịu hương nhài</p><span class="mq-w">Túi 65g</span></div>
+    </div>
+    <div class="hq">
+      <span class="eyebrow">Hũ quà ngày xuân</span>
+      <h3 class="wn-title">Hũ quà <em>sấy dẻo &amp; hạt</em></h3>
+      <p class="sec-lead">Trái cây sấy dẻo và các loại hạt Việt Nam đựng trong hũ nhựa nắp vàng, nhãn đỏ ép kim, sang trọng và tiện dùng. Có thể thêm vào set quà hoặc đặt riêng theo yêu cầu.</p>
+      <div class="hq-pics">
+        <img class="hq-cut" src="img/tet/hu/dan-hu.webp" alt="Dàn hũ nhựa nắp vàng, nhãn đỏ: vỏ bưởi, cam, mãng cầu, ổi, thơm, đu đủ, xoài, chanh dây, hạt điều" loading="lazy" width="960" height="783">
+        <img class="hq-photo" src="img/tet/hu/can-canh.webp" alt="Cận cảnh nhãn đỏ ép kim trên các hũ sấy dẻo" loading="lazy" width="1100" height="825">
+      </div>
+      <div class="hq-tables">
+        <div class="hq-table-wrap"><table class="hq-table">
+          <thead><tr><th>STT</th><th>Sản phẩm (hũ nhựa)</th><th>Trọng lượng</th></tr></thead>
+          <tbody>
+            <tr class="hq-g"><th colspan="3" scope="colgroup">Trái cây sấy dẻo</th></tr>
+            <tr><td>1</td><td>Vỏ bưởi sấy dẻo</td><td>100g</td></tr>
+            <tr><td>2</td><td>Vỏ bưởi chanh dây sấy dẻo</td><td>100g</td></tr>
+            <tr><td>3</td><td>Chanh dây Bazan sấy dẻo (miếng)</td><td>150g</td></tr>
+            <tr><td>4</td><td>Đu đủ sấy dẻo</td><td>150g</td></tr>
+            <tr><td>5</td><td>Xoài keo sấy dẻo đặc biệt</td><td>150g</td></tr>
+            <tr><td>6</td><td>Xoài muối ớt chua cay</td><td>150g</td></tr>
+            <tr><td>7</td><td>Xoài sấy dẻo phủ socola</td><td>80g</td></tr>
+            <tr><td>8</td><td>Thơm sấy dẻo Hậu Giang ít đường</td><td>150g</td></tr>
+            <tr><td>9</td><td>Ổi sấy dẻo</td><td>150g</td></tr>
+            <tr><td>10</td><td>Ổi muối ớt sấy dẻo</td><td>150g</td></tr>
+            <tr><td>11</td><td>Cam vàng Navel Úc sấy dẻo</td><td>150g</td></tr>
+            <tr><td>12</td><td>Nho khô 3 màu</td><td>150g</td></tr>
+          </tbody>
+        </table></div>
+        <div class="hq-table-wrap"><table class="hq-table">
+          <thead><tr><th>STT</th><th>Sản phẩm (hũ nhựa)</th><th>Trọng lượng</th></tr></thead>
+          <tbody>
+            <tr class="hq-g"><th colspan="3" scope="colgroup">Các loại hạt</th></tr>
+            <tr><td>13</td><td>Hạt điều Bình Phước rang muối size L</td><td>150g</td></tr>
+            <tr><td>14</td><td>Hạt điều tỏi ớt truyền thống</td><td>150g</td></tr>
+            <tr><td>15</td><td>Hạt điều chocolate Malaysia</td><td>150g</td></tr>
+            <tr><td>16</td><td>Hạt điều Tomyum Thái</td><td>150g</td></tr>
+            <tr><td>17</td><td>Hạt điều vị dừa</td><td>150g</td></tr>
+            <tr><td>18</td><td>Hạt điều vị quế</td><td>150g</td></tr>
+            <tr><td>19</td><td>Hạt macca Đắk Lắk thượng hạng</td><td>150g</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="hq-g"><th colspan="3" scope="colgroup">Khô</th></tr>
+            <tr><td>20</td><td>Khô gà lá chanh loại 1</td><td>100g</td></tr>
+            <tr><td>21</td><td>Khô heo cháy tỏi</td><td>100g</td></tr>
+            <tr><td>22</td><td>Khô bò miếng thượng hạng</td><td>100g</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="hq-g"><th colspan="3" scope="colgroup">Trà &amp; thảo mộc</th></tr>
+            <tr><td>23</td><td>Trà lài thượng hạng</td><td>40g</td></tr>
+            <tr><td>24</td><td>Hồng trà Shan tuyết</td><td>50g</td></tr>
+            <tr><td>25</td><td>Đông trùng hạ thảo</td><td>10g</td></tr>
+            <tr><td>26</td><td>Nấm linh chi thái lát</td><td>20g</td></tr>
+          </tbody>
+        </table></div>
+      </div>
     </div>
     <div class="wn">
       <span class="eyebrow">Đi cùng bộ quà</span>
