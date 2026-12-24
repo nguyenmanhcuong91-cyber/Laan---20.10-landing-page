@@ -199,6 +199,7 @@ aria-label="Chat Zalo" => aria-label="Chat on Zalo"
 Gọi hotline 0399 995 729 => Call our hotline +84 399 995 729
 'Chú dê sáp' => 'Lucky wax goat'
 'Vang laRuVie 200 ml' => 'laRuVie fruit wine 200 ml'
+'Vang laRuVie 375 ml' => 'laRuVie fruit wine 375 ml'
 'Vang laRuVie 500 ml' => 'laRuVie fruit wine 500 ml'
 'Vang laRuVie Fusion 500 ml' => 'laRuVie Fusion wine 500 ml'
 '2 chai ' => '2 bottles of '
